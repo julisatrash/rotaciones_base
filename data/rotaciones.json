@@ -1,0 +1,12 @@
+"NC Trek NEO": {       "1.4": {
+            personas: {
+                "Ana":["Marcadores de IM","Fundas"], "Brayner":["Hipotubo","Notch","Leak Test","Empaque"], "Carlos":["Distal Laser","Hidro","Empaque"], "Celia":["IM Necking","Marcadores de IM","Notch","Hipotubo"], "Elizabeth":["IM Necking","Marcadores de IM","Laser de Marcadores"], "Elvia":["OM"], "Estefany":["Plasma","Hidro","Fold"], "Gian Marco":["Notch","Hipotubo","Sidearm"], "Jaqueline":["Sidearm","Coil"], "Jennifer":["Distal Laser","Notch","Hipotubo"], "Jeremy":["Press","Coil","Fundas"], "Johan":["OM","Proximal"], "Jose L.":["Hidro","Plasma","Laser de Marcadores"], "Jose P.":["OM","Plasma","Hidro","Fold"], "Juan":["Notch","Plasma","Hidro"], "Julian":["Fold","Press","Pouch","Empaque"], "Karina":["Laser de Marcadores"], "Kevin":["Marcadores de IM","Proximal","Fold"], "Kervin":["OM","Distal Prep","Distal Laser"], "Keylin":["IM Necking","Marcadores de IM","Laser de Marcadores"], "Leslie":["Leak Test","Plasma","Fold"], "Melania":["OM","Plasma","Hidro"], "Monserrat":["Corte de Balloon","Proximal","Distal Prep","Leak Test"], "Older":["Notch","Plasma","Hidro","Fundas"], "Rebeca":["Marcadores de IM","Distal Prep"], "Sebastian":["Corte de Balloon","Press","Coil","Pouch"], "Sharon":["IM Necking","Marcadores de IM","Laser de Marcadores"], "Stephanie":["Leak Test","Press","Fundas"], "Suchayle":["OM","Distal Laser","Notch","Hipotubo"], "Valeria":["IM Necking","Marcadores de IM","Hipotubo","Sidearm"]
+            },
+            estaciones: {
+                "IM Necking":2, "Marcadores de IM":2, "Laser de Marcadores":2, "OM":2, "Corte de Balloon":1, "Proximal":1, "Distal Prep":2, "Distal Laser":2, "Notch":3, "Hipotubo":2, "Sidearm":1, "Leak Test":1, "Plasma":1, "Hidro":1, "Fold":2, "Fundas":1, "Press":1, "Coil":1, "Pouch":1, "Empaque":1
+            },
+            ordenEstaciones: [
+                "IM Necking", "Marcadores de IM", "Laser de Marcadores", "OM", "Corte de Balloon", "Proximal", "Distal Prep", "Distal Laser", "Notch", "Hipotubo", "Sidearm", "Leak Test", "Plasma", "Hidro", "Fold", "Fundas", "Press", "Coil", "Pouch", "Empaque"
+            ]
+        }
+Subida inicial
